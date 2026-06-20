@@ -1,0 +1,10 @@
+{
+  "name": "SpawnButton",
+  "className": "TextButton",
+  "properties": {
+    "BorderSizePixel": 0,
+    "Text": "Spawn Hero",
+    "TextScaled": true,
+    "TextWrapped": true
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "RequestSpawnHero",
+  "className": "RemoteEvent",
+  "properties": {}
+}

@@ -1,0 +1,20 @@
+{
+  "name": "StarterPlayer",
+  "className": "StarterPlayer",
+  "childCount": 2,
+  "children": [
+    {
+      "name": "StarterPlayerScripts",
+      "className": "StarterPlayerScripts",
+      "childCount": 0,
+      "children": []
+    },
+    {
+      "name": "StarterCharacterScripts",
+      "className": "StarterCharacterScripts",
+      "childCount": 0,
+      "children": []
+    }
+  ],
+  "syncedAt": "2026-06-20T08:46:51.543Z"
+}

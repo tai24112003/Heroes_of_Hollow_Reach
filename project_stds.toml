@@ -1,0 +1,22 @@
+# Selene custom standard library — Heroes of Hollow Reach
+# https://kampfkarren.github.io/selene/
+#
+# STATUS: INACTIVE PLACEHOLDER
+#
+# This file is NOT currently active. To activate it:
+#   1. Open selene.toml
+#   2. Change: std = "roblox"
+#      To:     std = "roblox+project_stds"
+#
+# Selene will then look for this file (project_stds.toml) in the repo root
+# and merge these globals with the built-in roblox standard.
+#
+# Add project-specific globals here when a module is used as a true global
+# (i.e., assigned to _G or shared, which is FORBIDDEN by ArchitectureRules F-03).
+# In practice, this file should remain empty for this project.
+# All inter-service communication uses require() or EventBus subscriptions.
+
+[globals]
+# No project-level globals are defined.
+# All services are required via explicit require() paths.
+# See _docs/Standards/ArchitectureRules.md: F-03 (no _G / shared for mutable state).

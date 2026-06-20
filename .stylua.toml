@@ -1,0 +1,21 @@
+# StyLua configuration — Heroes of Hollow Reach
+# https://github.com/JohnnyMorganz/StyLua
+#
+# Non-default choices explained:
+#   column_width = 120
+#     Default is 80. Luau service code with per-player keying and typed parameters
+#     regularly exceeds 80 characters on a single meaningful line. 120 avoids
+#     forcing artificial line breaks that harm readability without improving it.
+#
+#   collapse_simple_statement = "Never"
+#     Forces if/for/while bodies onto their own line even when they are one
+#     expression. In --!strict code, one-liner bodies hide type errors; keeping
+#     them expanded makes violations visible during code review.
+
+column_width = 120
+line_endings = "Unix"
+indent_type = "Spaces"
+indent_width = 4
+quote_style = "AutoPreferDouble"
+call_parentheses = "Always"
+collapse_simple_statement = "Never"

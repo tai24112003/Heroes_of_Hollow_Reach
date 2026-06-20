@@ -1,0 +1,149 @@
+{
+  "name": "ReplicatedStorage",
+  "className": "ReplicatedStorage",
+  "childCount": 2,
+  "children": [
+    {
+      "name": "Shared",
+      "className": "Folder",
+      "childCount": 5,
+      "children": [
+        {
+          "name": "Types",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "Config",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "Data",
+          "className": "Folder",
+          "childCount": 5,
+          "children": [
+            {
+              "name": "Items",
+              "className": "ModuleScript",
+              "childCount": 0,
+              "children": []
+            },
+            {
+              "name": "Zones",
+              "className": "ModuleScript",
+              "childCount": 0,
+              "children": []
+            },
+            {
+              "name": "Classes",
+              "className": "ModuleScript",
+              "childCount": 0,
+              "children": []
+            },
+            {
+              "name": "Traits",
+              "className": "ModuleScript",
+              "childCount": 0,
+              "children": []
+            },
+            {
+              "name": "Goals",
+              "className": "ModuleScript",
+              "childCount": 0,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Remotes",
+          "className": "Folder",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "Util",
+          "className": "Folder",
+          "childCount": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Remotes",
+      "className": "Folder",
+      "childCount": 11,
+      "children": [
+        {
+          "name": "GetHeroCount",
+          "className": "RemoteFunction",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "RequestSpawnHero",
+          "className": "RemoteEvent",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "GetPrestigePreview",
+          "className": "RemoteFunction",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "GetUpgradeTree",
+          "className": "RemoteFunction",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "RequestPrestige",
+          "className": "RemoteEvent",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "RequestUpgrade",
+          "className": "RemoteEvent",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "PrestigeResult",
+          "className": "RemoteEvent",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "DebugGetSnapshot",
+          "className": "RemoteFunction",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "DebugGetHeroDetail",
+          "className": "RemoteFunction",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "DebugCommand",
+          "className": "RemoteFunction",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "DebugEvent",
+          "className": "RemoteEvent",
+          "childCount": 0,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "syncedAt": "2026-06-20T08:17:13.874Z"
+}

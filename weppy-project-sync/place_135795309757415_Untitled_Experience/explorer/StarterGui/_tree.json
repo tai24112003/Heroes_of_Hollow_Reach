@@ -1,0 +1,53 @@
+{
+  "name": "StarterGui",
+  "className": "StarterGui",
+  "childCount": 3,
+  "children": [
+    {
+      "name": "HeroUI",
+      "className": "ScreenGui",
+      "childCount": 2,
+      "children": [
+        {
+          "name": "HeroLabel",
+          "className": "TextLabel",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "SpawnButton",
+          "className": "TextButton",
+          "childCount": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "PrestigeUI",
+      "className": "ScreenGui",
+      "childCount": 1,
+      "children": [
+        {
+          "name": "PrestigeController",
+          "className": "LocalScript",
+          "childCount": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "DebugUI",
+      "className": "ScreenGui",
+      "childCount": 1,
+      "children": [
+        {
+          "name": "DebugController",
+          "className": "LocalScript",
+          "childCount": 0,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "syncedAt": "2026-06-20T08:17:15.050Z"
+}

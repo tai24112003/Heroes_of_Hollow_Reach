@@ -1,0 +1,11 @@
+{
+  "name": "HeroLabel",
+  "className": "TextLabel",
+  "properties": {
+    "TextWrapped": true,
+    "BackgroundTransparency": 0.30000001192092896,
+    "Text": "Heroes: Loading...",
+    "TextScaled": true,
+    "ZIndex": 2
+  }
+}

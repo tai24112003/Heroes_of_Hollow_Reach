@@ -1,0 +1,26 @@
+{
+  "name": "UICorner",
+  "className": "UICorner",
+  "properties": {
+    "TopLeftRadius": {
+      "scale": 0,
+      "offset": 12
+    },
+    "TopRightRadius": {
+      "scale": 0,
+      "offset": 12
+    },
+    "BottomRightRadius": {
+      "scale": 0,
+      "offset": 12
+    },
+    "CornerRadius": {
+      "scale": 0,
+      "offset": 12
+    },
+    "BottomLeftRadius": {
+      "scale": 0,
+      "offset": 12
+    }
+  }
+}

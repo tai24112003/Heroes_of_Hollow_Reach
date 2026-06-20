@@ -1,0 +1,64 @@
+# ============================================================
+# Weppy MCP — generated logs, telemetry, and state tracking
+# These are tool output, not authored source. Never commit.
+# ============================================================
+weppy-project-sync/**/observability/
+weppy-project-sync/**/*.jsonl
+weppy-project-sync/**/.sync-index.json
+weppy-project-sync/**/sourcemap.json
+weppy-project-sync/**/changes.log
+weppy-project-sync/**/stats.json
+
+# ============================================================
+# Roblox build artifacts
+# Produced by: rojo build default.project.json
+# ============================================================
+build/
+*.rbxl
+*.rbxlx
+
+# Roblox Studio temporary model/mesh exports (not authored source)
+*.rbxm
+*.rbxmx
+
+# ============================================================
+# Wally — installed package directory
+# Run "wally install" to restore locally. Do not commit.
+# ============================================================
+Packages/
+ServerPackages/
+
+# ============================================================
+# Luau Language Server generated cache
+# ============================================================
+.luau-lsp/
+
+# ============================================================
+# OS-generated metadata files
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Editor and IDE cache files
+# ============================================================
+.idea/
+.vs/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# ============================================================
+# Log files at project level
+# (Weppy-specific logs are covered above)
+# ============================================================
+logs/
+*.log

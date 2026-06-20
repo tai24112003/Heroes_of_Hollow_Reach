@@ -1,0 +1,8 @@
+{
+  "name": "PrestigeUI",
+  "className": "ScreenGui",
+  "properties": {
+    "ResetOnSpawn": false,
+    "ZIndexBehavior": "Enum.ZIndexBehavior.Sibling"
+  }
+}

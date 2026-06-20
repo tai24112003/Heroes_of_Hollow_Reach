@@ -1,0 +1,39 @@
+{
+  "name": "StarterPlayer",
+  "className": "StarterPlayer",
+  "childCount": 2,
+  "children": [
+    {
+      "name": "StarterPlayerScripts",
+      "className": "StarterPlayerScripts",
+      "childCount": 3,
+      "children": [
+        {
+          "name": "UIController",
+          "className": "LocalScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "TownRenderer",
+          "className": "LocalScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "Screens",
+          "className": "Folder",
+          "childCount": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "StarterCharacterScripts",
+      "className": "StarterCharacterScripts",
+      "childCount": 0,
+      "children": []
+    }
+  ],
+  "syncedAt": "2026-06-20T08:17:15.228Z"
+}

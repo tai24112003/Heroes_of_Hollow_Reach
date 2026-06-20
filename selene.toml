@@ -1,0 +1,22 @@
+# Selene linter configuration — Heroes of Hollow Reach
+# https://kampfkarren.github.io/selene/
+#
+# Run: selene src/
+# Exit code 0 = clean. Any warning is a CI failure.
+
+# Use the built-in Roblox standard library.
+# This includes all Roblox globals: game, workspace, Instance, etc.
+std = "roblox"
+
+# To activate project-specific globals (e.g., if a global EventBus is added):
+# 1. Change the line above to: std = "roblox+project_stds"
+# 2. Define the globals in project_stds.toml at repo root
+# (project_stds.toml is present as a documented placeholder)
+
+# Directories to exclude from linting
+exclude = [
+  "weppy-project-sync/",
+  "Packages/",
+  "ServerPackages/",
+  "build/",
+]

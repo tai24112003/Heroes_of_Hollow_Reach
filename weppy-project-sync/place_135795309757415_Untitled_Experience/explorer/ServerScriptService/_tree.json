@@ -1,0 +1,129 @@
+{
+  "name": "ServerScriptService",
+  "className": "ServerScriptService",
+  "childCount": 2,
+  "children": [
+    {
+      "name": "RemoteHandler",
+      "className": "Script",
+      "childCount": 0,
+      "children": []
+    },
+    {
+      "name": "Services",
+      "className": "Folder",
+      "childCount": 18,
+      "children": [
+        {
+          "name": "SimulationService",
+          "className": "Script",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "HeroService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "SpawnerService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "CombatService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "EquipmentAI",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "EconomyService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "CraftingService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "TownService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "RelationshipService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "FameService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "GoalService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "PartyService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "PrestigeService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "EventLogService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "DataService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "MonetizationService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "EventBus",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        },
+        {
+          "name": "DebugService",
+          "className": "ModuleScript",
+          "childCount": 0,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "syncedAt": "2026-06-20T08:17:14.926Z"
+}

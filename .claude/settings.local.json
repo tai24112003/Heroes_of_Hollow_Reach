@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(extract-text \"_docs/GDD_Heroes_of_Hollow_Reach.docx\")",
+      "Bash(pandoc --version)",
+      "PowerShell(python -c \"import docx; print\\('python-docx available'\\)\" 2>&1)",
+      "mcp__plugin_weppy-roblox-ai-toolkit_weppy-roblox-mcp__manage_scripts",
+      "mcp__plugin_weppy-roblox-ai-toolkit_weppy-roblox-mcp__query_instances",
+      "mcp__plugin_weppy-roblox-ai-toolkit_weppy-roblox-mcp__execute_luau",
+      "mcp__plugin_weppy-roblox-ai-toolkit_weppy-roblox-mcp__mutate_instances",
+      "mcp__Roblox_Studio__list_roblox_studios",
+      "mcp__Roblox_Studio__search_game_tree",
+      "mcp__Roblox_Studio__script_search",
+      "mcp__Roblox_Studio__script_read",
+      "mcp__plugin_weppy-roblox-ai-toolkit_weppy-roblox-mcp__batch_execute",
+      "mcp__Roblox_Studio__execute_luau",
+      "mcp__Roblox_Studio__get_console_output",
+      "Bash(aftman --version)",
+      "Bash(rojo --version)",
+      "Bash(wally --version)",
+      "PowerShell(winget --version 2>$null)",
+      "PowerShell(scoop --version 2>$null)",
+      "PowerShell(if \\($?\\) { \"winget:OK\" } else { \"winget:MISSING\" })",
+      "PowerShell(if \\($?\\) { \"scoop:OK\" } else { \"scoop:MISSING\" })",
+      "PowerShell(winget search --name \"aftman\" --source winget 2>$null)",
+      "PowerShell(winget install --id LPGhatguy.Aftman --accept-package-agreements --accept-source-agreements --silent)",
+      "PowerShell(code --install-extension JohnnyMorganz.luau-lsp 2>&1)",
+      "PowerShell(code --install-extension Kampfkarren.selene-vscode 2>&1)",
+      "PowerShell(code --install-extension JohnnyMorganz.stylua 2>&1)",
+      "PowerShell(Remove-Item \"c:\\\\Users\\\\aniga\\\\Desktop\\\\NewGame\\\\_docs\\\\Sprint00\" -Recurse -Force -Confirm:$false)"
+    ]
+  }
+}
